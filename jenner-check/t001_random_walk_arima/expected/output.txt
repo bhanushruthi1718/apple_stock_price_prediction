@@ -1,0 +1,40 @@
+                                                Random walk forecasting
+
+Name of Variable = Price
+
+Number of Observations    30
+
+Descriptive Statistics
+
+  Mean              5661.1333
+  Std Dev           1133.9081
+  Minimum           4015.0000
+  Maximum           8250.0000
+
+Autocorrelations
+
+  Lag    Correlation    Std Error
+  ---    -----------    ---------
+  Lag   1     0.563488     0.182574
+  Lag   2     0.141199     0.233455
+  Lag   3     0.004064     0.236285
+  Lag   4     0.071139     0.236287
+  Lag   5     0.110573     0.237000
+  Lag   6     0.225299     0.238713
+  Lag   7     0.300683     0.245699
+  Lag   8     0.202466     0.257673
+  Lag   9     0.086972     0.262922
+  Lag  10     0.010476     0.263880
+  Lag  11    -0.049659     0.263893
+  Lag  12    -0.086147     0.264205
+  Lag  13    -0.085564     0.265139
+  Lag  14    -0.072396     0.266058
+
+Model: ARIMA(0,1,0)
+
+Fit Statistics:
+  AIC: 485.7237
+  BIC: 487.0910
+  Variance Estimate: 1027370.876634
+
+

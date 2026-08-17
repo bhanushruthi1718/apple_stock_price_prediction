@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_boxjenkins_arima",
+  "source_file": "PROJECT_GROUP03_CODE.sas",
+  "source_blob_sha": "27a432387b730979f689d7df2d3361c5375b476d",
+  "source_commit": "561abd84c07de3d3b37f9a7e8a5ffd161f206111",
+  "notes": "Box-Jenkins ARIMA block (ML estimation, OUTCOV/OUTEST/OUTMODEL/OUTSTAT datasets, outlier detection) from the repo's script -- the project's namesake technique -- against the same 30-row inline DATALINES sample used across these bundles. PROC ARIMA options are unmodified from the original."
+}

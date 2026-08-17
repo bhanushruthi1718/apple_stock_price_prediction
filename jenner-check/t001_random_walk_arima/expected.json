@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T20:02:00Z",
+  "_captured_run_id": "r_dd18d3f3a35942fa90e6949538218d74",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote WORK.GROUP03 (30 rows, 4 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC ARIMA completed. 1 model(s) estimated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

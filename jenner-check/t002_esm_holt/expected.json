@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T20:02:30Z",
+  "_captured_run_id": "r_faf711d56bd641afb683bdeb1ccd5471",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote WORK.GROUP03 (30 rows, 4 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: Using Python for ESM estimation"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
