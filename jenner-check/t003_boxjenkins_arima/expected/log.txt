@@ -1,0 +1,31 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA WORK.GROUP03
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote WORK.GROUP03 (30 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to BOX-JENKINS FORECASTING MODEL FOR APPLE STOCK PRICE PREDICTION.
+NOTE: PROC SORT data=WORK.GROUP03
+
+NOTE: Read 30 rows from WORK.GROUP03.
+NOTE: Wrote Work.preProcessedData (30 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC ARIMA data=Work.preProcessedData
+
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: OUTCOV dataset work.outcov0001 created.
+NOTE: OUTEST dataset work.outest0001 created.
+NOTE: OUTMODEL dataset work.outmodel0001 created.
+NOTE: OUTSTAT dataset work.outstat0001 created.
+NOTE: ODS plot written: arima_acf.spec.json
+NOTE: ODS plot written: arima_forecast.spec.json
+NOTE: ODS plot written: arima_diagnostics.spec.json
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+NOTE: PROC DELETE datasets=Work.preProcessedData
+
+NOTE: Deleting WORK.PREPROCESSEDDATA (memtype=DATA).
+NOTE: 1 dataset(s) deleted.

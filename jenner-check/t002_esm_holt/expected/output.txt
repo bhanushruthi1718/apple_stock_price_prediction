@@ -1,0 +1,36 @@
+                                               HOLT exponential smoothing
+
+
+Exponential Smoothing Forecast for Price
+Method: LINEAR
+Number of Observations: 30
+Forecast Periods: 12
+
+Fit Statistics:
+  RMSE     = 1194.5855
+  MAE      = 637.3583
+  MAPE     = 12.2757
+  MSE      = 1427034.4182
+  AIC      = 414.9622
+
+Smoothing Weights:
+  ALPHA      = 0.9999
+  BETA       = 0.2195
+
+Forecasts:
+  Period     Predict        
+  1          4042.7812      
+  2          3860.4686      
+  3          3678.1559      
+  4          3495.8433      
+  5          3313.5306      
+  6          3131.2180      
+  7          2948.9053      
+  8          2766.5927      
+  9          2584.2800      
+  10         2401.9674      
+  11         2219.6547      
+  12         2037.3421      
+
+
+
